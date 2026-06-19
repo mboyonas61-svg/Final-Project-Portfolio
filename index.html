@@ -1,0 +1,189 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name=<!"viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mary Jane Portfolio</title>
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Background -->
+    <div class="bg-animation">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Navigation -->
+    <header>
+        <h2 class="logo">Mary Jane</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#hobbies">Hobbies</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="home">
+
+        <div class="profile">
+            <img src="profile.jpg" alt="Profile">
+        </div>
+
+        <div class="home-content">
+            <h3>Hello, I'm</h3>
+            <h1>Mary Jane Boyonas</h1>
+
+            <p>
+                BSIT Student | Future IT Professional
+            </p>
+
+            <div class="buttons">
+                <a href="#about" class="btn">About Me</a>
+                <a href="#contact" class="btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about reveal">
+
+        <div class="about-text">
+            <h2>About Me</h2>
+
+            <p>
+                Hello! I am Mary Jane C. Boyonas, a first-year Bachelor of Science in Information Technology (BSIT) student at
+                Agusan del Sur State University. I currently live in Consuelo, Bunawan, Agusan del Sur, where I have spent most of my life
+                learning, growing, and developing my interests. As a student, I am passionate about technology and eager to explore the 
+                different fields within Information Technology, especially programming, software development, and computer systems. 
+            </p>
+
+            <p>
+                I enjoy learning new things and continuously improving my knowledge and skills through my studies and personal experiences.
+                Being an IT student has inspired me to become more creative, analytical, and determined in solving problems. I believe that
+                technology plays an important role in today’s world, and I am excited to be part of a field that creates innovative
+                solutions and opportunities.
+            </p>
+
+            <p>
+                My goal is to continuously enhance my programming skills, gain valuable experience, and expand my understanding of modern
+                technologies. Through hard work, dedication, and lifelong learning, I aspire to become a successful IT professional who can
+                contribute positively to society and make a meaningful impact in the technology industry in the future.
+            </p>
+            <div class="skills">
+
+                <div class="skill">
+                    <p>HTML</p>
+                    <div class="bar">
+                        <div class="fill html"></div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <p>CSS</p>
+                    <div class="bar">
+                        <div class="fill css"></div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <p>JavaScript</p>
+                    <div class="bar">
+                        <div class="fill js"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="about-image">
+            <img src="profile.jpg" alt="">
+        </div>
+
+    </section>
+
+    <!-- HOBBIES -->
+    <section id="hobbies" class="reveal">
+
+        <h2 class="title">My Hobbies</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="hobby1.jpg">
+                <h3>Watching K-dramas</h3>
+                <p>I enjoy watching Korean dramas because of thier
+                   interesting stories, emotional scenes, and talented actors.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="hobby2.jpg">
+                <h3>Listening to Music</h3>
+                <p>Music helps me focus, reduce stress,
+                   and improve my mood throughout the day.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="hobby3.jpg">
+                <h3>Playing Online Games</h3>
+                <p>Playing online games helps me relax, have fun,
+                   and connect with friends.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="hobby4.jpg">
+                <h3>Dancing</h3>
+                <p>Dancing allows me to express myself,
+                   stay active, and enjoy different styles of music.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="reveal">
+
+        <h2 class="title">Contact Me</h2>
+
+        <form id="contactForm">
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="text" placeholder="Phone Number">
+
+            <textarea placeholder="Your Message"></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Mary Jane Portfolio</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
